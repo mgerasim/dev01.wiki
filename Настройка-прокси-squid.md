@@ -6,7 +6,7 @@
 3. Установить прокси squid
 * ```yum install -y squid```
 4. Настроить прокси squid
-* ```vi /etc/squid/squid.conf
+* ```vi /etc/squid/squid.conf```
 5. Добавить доступ подсети (отличной от стандартной 192.168.0.0/16, 172.16.0.0/12, 10.0.0.0/8)
 * ```acl localnet src 134.0.117.65/24```
 6. Разрешить весь трафик
@@ -18,3 +18,5 @@
 9.  Запустить прокси squid
 * ```systemctl start squid```
 * ```systemctl enable squid```
+10. Проверить через сайт 
+* ```2ip.ru```
