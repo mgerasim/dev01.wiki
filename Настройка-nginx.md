@@ -10,3 +10,7 @@
 * ```sudo ufw status```
 3. Проверить работу веб-сервера
 * ```systemctl status nginx```
+4. Определить IP адрес сервера
+* ```ip addr show eth0 | grep inet | awk '{ print $2; }' | sed 's/\/.*$//'```
+* ```sudo apt-get install curl```
+* ```curl -4 icanhazip.com```
