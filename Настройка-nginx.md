@@ -8,3 +8,5 @@
 * ```sudo ufw allow 'Nginx HTTP'```
 * Проверить изменения
 * ```sudo ufw status```
+3. Проверить работу веб-сервера
+* ```systemctl status nginx```
